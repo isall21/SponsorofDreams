@@ -226,6 +226,36 @@ img[data-zoom]{cursor:zoom-in}
 .hero-checks{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
 .hero-checks li{display:flex;gap:12px;align-items:flex-start;font-weight:500;color:var(--navy);line-height:1.45}
 .hero-checks li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-size:.85rem;font-weight:600;display:grid;place-items:center;margin-top:1px}
+
+/* === revisi Des 2026: tentang buku & untuk siapa === */
+.story{background:#f4f8fe;border-top:1px solid #e6eef9}
+.story-grid{display:grid;gap:32px;align-items:start}
+.story h2 em{font-style:italic;font-weight:500;color:var(--gold-d)}
+.story-lead{font-size:1.18rem;color:var(--ink);max-width:56ch}
+.whisper{margin:6px 0 22px;padding:14px 20px;border-left:4px solid var(--gold);background:#fff;border-radius:0 14px 14px 0;font:italic 500 1.45rem/1.4 "Playfair Display",Georgia,serif;color:var(--navy);box-shadow:0 6px 18px rgba(11,31,58,.06);max-width:30ch}
+.story p{max-width:58ch}
+.small-h{font-weight:600;color:var(--navy);margin:18px 0 10px}
+.places{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.places li{padding:7px 14px;border-radius:99px;background:#fff;border:1.5px solid var(--blue);color:var(--navy);font-weight:500;font-size:.95rem}
+.map-card{padding:28px 24px;border-radius:22px;background:var(--navy);color:#fff;box-shadow:0 18px 40px rgba(11,31,58,.22)}
+.map-card .tag{display:inline-block;padding:4px 12px;border-radius:99px;background:rgba(233,212,154,.16);color:var(--gold-l);font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.map-card h3{color:#fff;font-size:1.6rem;font-weight:800;margin:14px 0 10px}
+.map-card p{color:#d5deee}
+.steps{list-style:none;counter-reset:s;margin:18px 0;padding:0;display:grid;gap:12px}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;padding:14px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.steps li::before{content:counter(s);flex:none;width:32px;height:32px;border-radius:50%;background:var(--gold);color:var(--navy);font:800 1rem "Playfair Display",serif;display:grid;place-items:center}
+.steps b{display:block;color:#fff;font-weight:600;line-height:1.35}
+.steps span{display:block;color:#b9c6dc;font-size:.95rem;line-height:1.45;margin-top:2px}
+.map-card .map-end{margin:0;font-size:1.12rem;color:#fff}
+.map-card .map-end b{color:var(--gold-l)}
+.bluesec .lead{color:var(--navy);max-width:62ch;font-size:1.15rem}
+.bluesec .lead b{font-weight:700}
+.why blockquote{margin:14px 0 0;padding:14px 16px;border-radius:12px;background:#f4f8fe;border-left:4px solid var(--gold);font:italic 500 1.08rem/1.55 "Playfair Display",Georgia,serif;color:var(--navy)}
+.why blockquote cite{display:block;margin-top:8px;font:600 .9rem Jost,sans-serif;font-style:normal;color:var(--gold-d)}
+@media(min-width:800px){
+ .story-grid{grid-template-columns:1.1fr .9fr;gap:48px}
+ .why.three{grid-template-columns:repeat(3,1fr)}
+}
 </style>
  <!-- Meta Pixel Code -->
 <script>
@@ -269,6 +299,31 @@ src="https://www.facebook.com/tr?id=1687599612763656&ev=PageView&noscript=1"
 
 <div class="trust"><div class="wrap"><span>Penerima Chevening 2023/2024</span><span>M.Sc UCL</span><span>Hult Prize Dubai 2024</span><span>Pemenang Best Idea, Pitch Day London 2024</span></div></div>
 
+<section class="story" id="tentang">
+  <div class="wrap story-grid">
+    <div>
+      <hr class="rule">
+      <h2>Tentang <em>Sponsor of Dreams</em></h2>
+      <p class="story-lead">Sponsor of Dreams adalah kisah tentang mimpi yang pernah terasa terlalu jauh. Tentang rasa minder, keterbatasan, dan suara kecil dalam diri yang terus berbisik:</p>
+      <blockquote class="whisper">“Aku tidak cukup pantas.”</blockquote>
+      <p>Buku ini ditulis oleh <b>Hertauli Harianja</b>, seorang perempuan yang lahir di desa tanpa privilege. Dari titik yang sederhana dan penuh keterbatasan, ia berhasil menembus berbagai beasiswa dan fellowship bergengsi dunia.</p>
+      <p class="small-h">Perjalanannya membawanya melintasi:</p>
+      <ul class="places"><li>UK</li><li>Eropa</li><li>Australia</li><li>Timur Tengah</li><li>Korea</li><li>Berbagai negara di Asia</li></ul>
+    </div>
+    <div class="map-card">
+      <span class="tag">Panduan praktis &amp; aplikatif</span>
+      <h3>Peta yang jelas menuju beasiswamu</h3>
+      <p>Buku ini adalah panduan praktis yang aplikatif tentang bagaimana:</p>
+      <ol class="steps">
+        <li><div><b>Menemukan peluang beasiswa</b><span>150+ daftar beasiswa dalam &amp; luar negeri, jenjang S1 dan S2</span></div></li>
+        <li><div><b>Mempersiapkan diri</b><span>10 langkah persiapan sejak dini, dari essay sampai portofolio digital</span></div></li>
+        <li><div><b>Tips &amp; tricks dapatin beasiswanya</b><span>Essay, CV, IELTS/TOEFL, surat rekomendasi, dan strategi lolos seleksi</span></div></li>
+      </ol>
+      <p class="map-end">Sehingga kamu punya <b>peta yang jelas.</b></p>
+    </div>
+  </div>
+</section>
+
 <section class="ivory" id="isi">
   <div class="wrap">
     <hr class="rule">
@@ -291,11 +346,11 @@ src="https://www.facebook.com/tr?id=1687599612763656&ev=PageView&noscript=1"
   <div class="wrap">
     <hr class="rule">
     <h2>Kenapa harus punya e-book ini?</h2>
-    <div class="why">
-      <div><h3>Kamu tidak berjalan sendirian</h3><p>Akan ada rasa takut, penolakan, dan kebingungan. E-book ini menemanimu melewatinya, dengan langkah nyata dari penulis yang sudah menjalaninya.</p></div>
-      <div><h3>Masih SMA atau SMK?</h3><p>Beruntung kamu menemukannya lebih awal. Kamu punya waktu untuk mempersiapkan diri selangkah demi selangkah.</p></div>
-      <div><h3>Mahasiswa S1?</h3><p>Jadikan e-book ini bahan bakar untuk menjelajah dunia yang lebih luas.</p></div>
-      <div><h3>Sudah bekerja, menikah, atau merasa terlambat?</h3><p>Penulis meraih gelar Master di UCL lewat Beasiswa Chevening, yang tidak memiliki batas usia.</p></div>
+    <p class="lead">Buku ini tidak menjanjikan jalan yang mulus dan bertabur bunga. Akan ada rasa takut, penolakan, kebingungan, bahkan mungkin keinginan untuk menyerah. <b>Tetapi setidaknya, kali ini kamu tidak akan berjalan sendirian.</b></p>
+    <div class="why three">
+      <div><h3>Masih SMA atau SMK?</h3><p>Beruntunglah, karena kamu memegang buku ini lebih awal. Kamu punya waktu untuk mempersiapkan dirimu, selangkah demi selangkah.</p></div>
+      <div><h3>Mahasiswa S1?</h3><p>Jadikan buku ini bahan bakar untuk menjelajah dunia yang lebih luas.</p></div>
+      <div><h3>Sudah bekerja, menikah, atau merasa “sudah terlalu tua”?</h3><p>Kalau kamu berpikir semuanya sudah terlambat, justru sebaliknya.</p><blockquote>“Aku justru mendapatkan gelar Master dengan Beasiswa Chevening di UCL setelah menikah dan memiliki anak.”<cite>Hertauli Harianja</cite></blockquote></div>
     </div>
   </div>
 </section>
